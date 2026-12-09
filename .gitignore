@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+.vscode/
+.idea/
+
+# research project
+data/raw/
+results/cache/
+results/logs/
+results/classification/dev/
+results/classification/dev2/
+.dist/
